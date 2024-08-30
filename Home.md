@@ -13,7 +13,7 @@ Welcome to the documentation for the Tibetan Singing Bowl Simulations project. T
 This wiki is organized into the following sections:
 - [Installation Guide](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): How to set up the environment and install prerequisites.
 - [Project Usage](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): Instructions on how to run the project and the various Makefiles.
-- [Project Structure](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): Detailed description of the main directories and files.
+- [Project Structure](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/Project-Structure): Detailed description of the main directories and files.
 - [Makefile Documentation](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): Explanation of the Makefiles used and their main targets.
 - [Contributing](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): Guidelines for contributing to the project.
 - [FAQ](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/wiki/_new#): Answers to common questions and troubleshooting tips.
