@@ -4,19 +4,18 @@ The Tibetan Singing Bowl Simulations project is organized into several directori
 
 ## Directory and File Breakdown
 
-1. strofinati/
+1. `strofinati/`
 * **Purpose:** Likely serves as the output directory where processed audio files and recordings are stored.
 * **Contents:**
   * README.md: Documentation specific to this directory, explaining its role and contents.
-2. simulazioniCsound/
+2. `simulazioniCsound/`
 * **Purpose:** Houses various configurations and scripts for processing audio with Csound and FAUST.
 * **Contents:**
-  * strofinati/: Contains additional configurations or resources specific to the strofinati simulations.
   * csound_accelerando/ and csound_ritardando/: Directories that likely contain different configurations for accelerating or decelerating the audio processing using Csound.
   * Makefile: The central Makefile for this directory, which automates tasks related to Csound and FAUST processing.
   * simulazioniFaust/: Directory dedicated to simulations involving FAUST, including its own Makefile.
   * REAPER/: This directory may contain projects or files related to the REAPER digital audio workstation, used for further editing or processing.
-3. rec/
+3. `rec/`
 * **Purpose:** Likely serves as the output directory where processed audio files and recordings are stored.
 * **Contents:**
   * README.md: Documentation specific to this directory, explaining its role and contents.
@@ -25,10 +24,10 @@ The Tibetan Singing Bowl Simulations project is organized into several directori
 
 The project relies on several Makefiles to automate various aspects of the audio processing workflow:
 
-* Main Makefile (simulazioniCsound/Makefile): Coordinates the execution of other Makefiles, handling tasks such as Csound processing and FAUST audio processing.
-* Csound Processing Makefile (simulazioniCsound/csound_accelerando/Makefile): Manages the processing of .sco files using Csound, including file generation and cleanup.
-* FAUST Processing Makefile (simulazioniCsound/simulazioniFaust/Makefile): Handles the processing of .wav files using FAUST, applying specific audio effects.
-* FAUST Generation Makefile (simulazioniCsound/simulazioniFaust/faustDSP/Makefile): Compiles FAUST .dsp files into executables used for processing audio.
+* [Main Makefile](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/blob/main/simulazioniCsound/Makefile) (simulazioniCsound/Makefile): Coordinates the execution of other Makefiles, handling tasks such as Csound processing and FAUST audio processing.
+* [Csound Processing Makefile](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/blob/main/simulazioniCsound/csound_accelerando/Makefile) (simulazioniCsound/csound_accelerando/Makefile): Manages the processing of .sco files using Csound, including file generation and cleanup.
+* [FAUST Processing Makefile](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/blob/main/simulazioniCsound/simulazioniFaust/Makefile) (simulazioniCsound/simulazioniFaust/Makefile): Handles the processing of .wav files using FAUST, applying specific audio effects.
+* [FAUST Generation Makefile](https://github.com/DMGiulioRomano/tibetan-singing-bowl-simulations/blob/main/simulazioniCsound/simulazioniFaust/faustDSP/Makefile) (simulazioniCsound/simulazioniFaust/faustDSP/Makefile): Compiles FAUST .dsp files into executables used for processing audio.
 
 ## Conclusion
 
