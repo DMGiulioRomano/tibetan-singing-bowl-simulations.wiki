@@ -20,13 +20,18 @@ The .sco files in the csound_accelerando and csound_ritardando directories defin
 
 * Navigate to the simulazioniCsound/ directory:
 
-  `cd simulazioniCsound/`
+   ```
+   cd simulazioniCsound/
+   ```
+
 
 * Choose the processing type by setting the CS variable to either accelerando or ritardando in the main Makefile.
 
 * Run the Csound processing by executing the following command:
 
-  `make csound_process`
+  ```
+  make csound_process
+  ```
 
   This will:
 
@@ -49,22 +54,34 @@ The FAUST processing phase uses a .dsp file to generate an executable that will 
 
 * If you have modified the .dsp file, you will need to recompile the FAUST executable:
   
-  `cd simulazioniFaust/faustDSP/`
-  `make all`
+  ```
+  cd simulazioniFaust/faustDSP/
+  ```
+
+  ```
+  make all
+  ```
+
 
 * Navigate back to the simulazioniFaust/ directory:
 
-  `cd ..`
+  ```
+  cd ..
+  ```
 
 * Run the FAUST processing using the following command:
   
-  `make all`
+  ```
+  make all
+  ```
 
   This will process the Csound output files (.wav files) using the FAUST executable, applying the effects defined in the .dsp file.
 
 * If needed, you can choose which FAUST executable to use by setting the MONDO variable in the Makefile:
   
-  `make MONDO=<desired_executable> all`
+  ```
+  make MONDO=<desired_executable> all
+  ```
 
 ## Customizing the Main Makefile
 
@@ -78,17 +95,26 @@ The main Makefile in the simulazioniCsound/ directory allows you to control the 
 
   * To execute both the Csound and FAUST processes in sequence, simply run:
 
-    `make all`
+    ```
+    make all
+    ```
+
 
 ## Cleaning Up
 
 * To remove temporary files generated during processing, run:
 
-  `make clean`
+  ```
+  make clean
+  ```
+
 
 * To remove all output files, including those in the rec directory, run:
 
-  `make cleanAll`
+  ```
+  make cleanAll
+  ```
+
 
 ## Conclusion
 
