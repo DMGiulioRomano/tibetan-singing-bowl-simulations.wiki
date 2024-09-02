@@ -8,21 +8,29 @@ This guide provides step-by-step instructions for installing the necessary depen
 
 1. Install Homebrew if not already installed:
 
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+```zsh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
 2. Install Csound via Homebrew:
 
-`brew install csound`
+```zsh
+brew install csound
+```
 
 ### Linux (Debian/Ubuntu)
 
 1. Update your package list:
 
-`sudo apt-get update`
+```bash
+sudo apt-get update
+```
 
 2. Install Csound:
 
-`sudo apt-get install csound`
+```
+sudo apt-get install csound
+```
 
 ### Windows
 
@@ -43,25 +51,37 @@ This guide provides step-by-step instructions for installing the necessary depen
 
 3. Run the following commands:
 
-`make`
+```
+make
+```
 
-`sudo make install`
+```
+sudo make install
+```
 
 ## Python 3.9
 
 ### macOS
 
-`brew install python@3.9`
+```
+brew install python@3.9
+```
 
 ### Linux (Debian/Ubuntu)
 
 1. Update your package list:
 
-`sudo apt-get update`
+```
+sudo apt-get update
+```
+
 
 2. Install Python 3.9:
 
-`sudo apt-get install python3.9`
+```
+sudo apt-get install python3.9
+```
+
 
 ### Windows
 
@@ -71,7 +91,9 @@ This guide provides step-by-step instructions for installing the necessary depen
 
 3. Verify the installation:
 
-`python --version`
+```
+python --version
+```
 
 ## REAPER
 
@@ -89,7 +111,9 @@ This guide provides step-by-step instructions for installing the necessary depen
 
 2. Extract the tarball and run the install-reaper.sh script:
 
-`./install-reaper.sh`
+```
+./install-reaper.sh
+```
 
 3. Follow the installation prompts.
 
@@ -99,19 +123,27 @@ This guide provides step-by-step instructions for installing the necessary depen
 
 1. Make is pre-installed on macOS. However, if you encounter issues, you can install GNU Make via Homebrew:
 
-`brew install make`
+```
+brew install make
+```
+
 
 ### Linux
 
 2. Make is usually pre-installed on most distributions. If not, you can install it using:
 
-`sudo apt-get install build-essential`
+```
+sudo apt-get install build-essential
+```
+
 
 ### Windows
 
 1. Install make using a package manager like [Chocolatey](https://chocolatey.org/):
 
-`choco install make`
+```
+choco install make
+```
 
 2. Alternatively, you can use GnuWin to install GNU Make.
 
